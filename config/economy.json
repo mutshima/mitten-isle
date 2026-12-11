@@ -1,0 +1,14 @@
+{
+  "startCoins": 200,
+  "keepGoing": { "freeThrough": 15, "freePerDay": 0, "price": 150, "plain": 5 },
+  "snip": { "price": 60, "perTry": 0, "gift": 3 },
+  "undo": { "unlimitedThrough": 10, "oneThrough": 100000, "perLevel": 1, "price": 0 },
+  "reward": { "firstTry": 0, "bonusGift": 100 },
+  "products": [
+    { "id": "mi_starter", "title": "Starter pack", "coins": 1000, "snip": 5, "once": true, "starter": true },
+    { "id": "mi_coins_1", "title": "400 coins", "coins": 400 },
+    { "id": "mi_coins_2", "title": "1,100 coins", "coins": 1100 },
+    { "id": "mi_coins_3", "title": "2,400 coins", "coins": 2400, "tag": "Popular" },
+    { "id": "mi_coins_4", "title": "5,200 coins", "coins": 5200, "tag": "Best value" }
+  ]
+}
